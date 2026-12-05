@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="FrmCarga.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmInstrucciones.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmProgreso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmRealidades.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmRegistro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmResultados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Game.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="nivelDos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="nivelTres.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

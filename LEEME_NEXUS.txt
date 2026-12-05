@@ -1,0 +1,19 @@
+NEXUS - versión SQL Server
+==========================================================
+
+Pasos
+1. En SQL Server Management Studio abre y ejecuta NEXUS_BaseDeDatos.sql (crea la base NEXUS, tablas y procedimientos).
+2. Abre NEXUS.slnx en Visual Studio.
+3. Revisa la cadena de conexión en Conexion.cs (hay ejemplos para Express, LocalDB y usuario/clave).
+4. Compila (restaura el paquete NuGet Microsoft.Data.SqlClient) y F5.
+
+Código de base de datos
+Conexion.cs : cadena de conexión
+Datos.cs    : modelos + llamadas a procedimientos almacenados (usp_*)
+
+Flujo
+Menú -> Registro / Login -> Selección de realidad -> Carga -> Partida -> Resultados
+
+Dónde cambiar cosas
+- Nombres de las realidades: NexusCore.cs -> Realidades.Obtener
+- Fórmula de Estabilidad y mensajes de IRIS: NexusUI.cs -> HudNexus.Actualizar
