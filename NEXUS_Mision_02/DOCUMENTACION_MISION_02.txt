@@ -1,0 +1,53 @@
+NEXUS — MISIÓN 02: RASTRO ANÓMALO
+Proyecto de consola C# — .NET 8
+
+Estudiante: Carla Valentina Arevalo Escalante
+Fecha del documento: 14/12/2026
+
+1. CONTINUIDAD CON LA MISIÓN 01
+La Misión 01 presentó el Protocolo de Inmersión: registro del cadete, realidad asignada, energía, estabilidad y autorización de ingreso. Esta Misión 02 reutiliza esos elementos y plantea una nueva fase de entrenamiento dentro de la misma realidad.
+
+2. OBJETIVO
+Explorar tres sectores de la realidad asignada, registrar sus lecturas, correlacionar los datos y localizar una señal anómala. El cadete debe elegir el protocolo correcto para aislar la señal y reportarla a IRIS.
+
+3. FUNCIONAMIENTO
+- El sistema registra nombre, edad, realidad, energía y estabilidad.
+- Se mantienen los criterios de autorización de la Misión 01: edad mínima de 16 años, energía mínima de 30 y estabilidad mínima de 60.
+- Cada escaneo consume 12 puntos de energía y reduce 4 puntos de estabilidad.
+- Se requieren tres escaneos para disponer de datos suficientes.
+- El análisis consume 10 puntos de energía.
+- La respuesta correcta es aislar la señal y enviarla a IRIS (opción 2).
+- Una respuesta incorrecta afecta la estabilidad.
+- Recuperar energía añade 20 puntos y reduce 3 puntos de estabilidad.
+- La misión puede abortarse desde el menú.
+- Si la energía llega a 0 o la estabilidad llega a 10 o menos, la inmersión se interrumpe por condición crítica.
+
+4. ESTRUCTURA
+Program.cs: punto de entrada.
+Cadete.cs: datos y estado del cadete; controla energía y estabilidad.
+RegistroEscaneo.cs: representa cada lectura obtenida durante la exploración.
+SistemaMision02.cs: administra el flujo, menú, escaneos, análisis, validaciones y resultado.
+
+5. PRUEBA PRINCIPAL
+Para completar la misión:
+- Registrar edad de 16 o más.
+- Ingresar energía de al menos 66 y estabilidad de al menos 72 para tener margen suficiente.
+- Escanear los tres sectores.
+- Consultar los registros.
+- Ejecutar el análisis y elegir la opción 2.
+
+6. CASOS DE PRUEBA SUGERIDOS
+- Cadete menor de 16 años: acceso denegado.
+- Energía inferior a 30: acceso denegado.
+- Estabilidad inferior a 60: acceso denegado.
+- Intentar analizar antes de tres escaneos: el sistema informa que faltan datos.
+- Introducir letras o números fuera de rango: el sistema solicita una entrada válida.
+- Elegir opción 2 en el análisis con los tres registros: misión completada.
+- Elegir opción 1 o 3: la estabilidad disminuye y la anomalía no se resuelve.
+- Abortar la inmersión: la misión termina como interrumpida.
+
+7. ALCANCE
+Este programa es una simulación de consola para la Misión 02. No reemplaza ni modifica el videojuego NEXUS de Windows Forms, no incorpora combate, enemigos, inventario ni progresión de niveles. La siguiente actividad de comunicación por red local podrá utilizar esta lógica como base para intercambiar comandos y respuestas entre NEXUS A y NEXUS B.
+
+8. TECNOLOGÍAS
+C#, programación orientada a objetos, clases, propiedades, métodos, listas, estructuras de control y validación de entradas.

@@ -1,0 +1,44 @@
+NEXUS — MISIÓN 01: PROTOCOLO DE INMERSIÓN
+Estudiante: Carla Valentina Arevalo Escalante
+Fecha: 14/12/2026
+Lenguaje: C#
+Tipo: Aplicación de consola
+
+1. DESCRIPCIÓN
+La aplicación representa una sesión de entrenamiento en el universo NEXUS, ambientado en el año 2297. El cadete registra sus datos, selecciona una realidad y proporciona sus niveles iniciales de energía y estabilidad. IRIS evalúa si cumple las condiciones para iniciar la simulación.
+
+2. REALIDADES DISPONIBLES
+- Ciudad en Ruinas: entorno urbano abandonado.
+- Laboratorio Sellado: instalación de investigación aislada.
+- Cementerio Olvidado: zona de alta interferencia.
+
+3. REGLAS DE LA SIMULACIÓN
+- Para ser autorizado, el cadete debe tener al menos 16 años, 30 puntos de energía y 60 puntos de estabilidad.
+- Explorar consume 15 puntos de energía y reduce la estabilidad entre 5 y 12 puntos.
+- Analizar anomalía consume 10 puntos de energía. Si la estabilidad es igual o inferior a 50, el análisis reduce 5 puntos adicionales.
+- Consultar estado no modifica los valores.
+- Recuperar energía añade 25 puntos, sin superar 100, pero reduce 3 puntos de estabilidad.
+- La desconexión requiere confirmación del cadete.
+
+4. CONDICIÓN DE ANOMALÍA IRIS
+IRIS emite una alerta cuando la estabilidad llega a 30 puntos o menos. También existe una condición combinada: si la energía es igual o inferior a 10 y la estabilidad es igual o inferior a 30, el sistema advierte que existe riesgo crítico. Si la estabilidad llega a 10 o menos, se ejecuta una desconexión automática de seguridad.
+
+5. VALIDACIONES Y SEGURIDAD
+- El nombre no puede estar vacío.
+- Las entradas numéricas se validan mediante int.TryParse.
+- La edad, energía, estabilidad y realidad se mantienen dentro de sus rangos.
+- Las opciones no válidas del menú se rechazan sin cerrar la aplicación.
+- Las operaciones comprueban que exista energía suficiente antes de ejecutarse.
+- La energía y la estabilidad no pueden ser inferiores a cero ni superiores a cien.
+
+6. EVENTO DE C#
+Se implementó el evento AlertaIris. El sistema lo activa cuando detecta una condición de interferencia o emergencia y un método suscrito muestra la alerta correspondiente.
+
+7. DIFICULTAD PRINCIPAL Y SOLUCIÓN
+Una dificultad importante es mantener los valores del cadete dentro de los límites permitidos después de cada operación. Se resolvió utilizando Math.Min y Math.Max para limitar los valores, además de validar las entradas antes de aceptarlas.
+
+8. CONCEPTOS DE PROGRAMACIÓN II
+Se aplican clases y objetos, variables, propiedades, asignaciones, operadores aritméticos y relacionales, estructuras condicionales, ciclos, métodos, validación de entradas, eventos y control del flujo del programa.
+
+NOTA
+Esta entrega corresponde únicamente a la Misión 01: simulador de entrenamiento en consola. No implementa el videojuego completo ni sus sistemas de combate, niveles o misiones.
