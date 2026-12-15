@@ -1,3 +1,9 @@
-﻿<Solution>
-  <Project Path="NEXUS.csproj" />
+<Solution>
+  <Project Path="../../../Downloads/Codigo_NEXUS_Mision02_Red_IP/NEXUS_Red_IP/NEXUS_Red_IP.csproj" />
+  <Project Path="../../../Downloads/NEXUS_Mision_01_Consola_Carla_Valentina/NEXUS_Mision_01/NEXUSMision01.csproj" />
+  <Project Path="../../../Downloads/NEXUS_Mision_02_Carla_Valentina/NEXUS_Mision_02/NEXUSMision02.csproj" />
+  <Project Path="../../../Downloads/NEXUS_Proyecto_v1.0/NEXUS_Proyecto/NEXUS/NEXUSv1.csproj" />
+  <Project Path="../../../Downloads/NEXUS_v1.4_Zombies/NEXUS/NEXUSC.csproj" />
+  <Project Path="../../../Downloads/NEXUS_v2.0_Proyecto_Completo/NEXUS/NEXUS.csproj" />
+  <Project Path="NEXUS_GRAFICO.csproj" />
 </Solution>
