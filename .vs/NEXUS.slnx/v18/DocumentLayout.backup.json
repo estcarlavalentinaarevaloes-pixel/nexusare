@@ -3,25 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\FABIANA\\source\\repos\\nexusare\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4B42A202-3DD1-3E89-3542-F3FEEFF13111}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUS.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\sistemamapas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{282DC6D6-D0B5-FA68-0F7C-3AF8DF71C557}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUSv1.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\realidadmapa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4B42A202-3DD1-3E89-3542-F3FEEFF13111}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUS.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\registroescaneo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4B42A202-3DD1-3E89-3542-F3FEEFF13111}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUS.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\realidadmapa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4B42A202-3DD1-3E89-3542-F3FEEFF13111}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUS.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4B42A202-3DD1-3E89-3542-F3FEEFF13111}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUS.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\nexusserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4B42A202-3DD1-3E89-3542-F3FEEFF13111}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUS.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\nexusclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4B42A202-3DD1-3E89-3542-F3FEEFF13111}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUS.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\cadete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{282DC6D6-D0B5-FA68-0F7C-3AF8DF71C557}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUSv1.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\sistemamapas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{55674C15-4F2B-1BF8-6B5A-E42C65D18513}|NEXUS_GRAFICO.csproj|c:\\users\\fabiana\\source\\repos\\nexusare\\nexus_grafico.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -32,8 +17,16 @@
       "RelativeMoniker": "D:0:0:{55674C15-4F2B-1BF8-6B5A-E42C65D18513}|NEXUS_GRAFICO.csproj|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{55674C15-4F2B-1BF8-6B5A-E42C65D18513}|NEXUS_GRAFICO.csproj|c:\\users\\fabiana\\source\\repos\\nexusare\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{55674C15-4F2B-1BF8-6B5A-E42C65D18513}|NEXUS_GRAFICO.csproj|solutionrelative:conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{282DC6D6-D0B5-FA68-0F7C-3AF8DF71C557}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUSv1.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\registroescaneo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282DC6D6-D0B5-FA68-0F7C-3AF8DF71C557}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUSv1.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\nexusserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282DC6D6-D0B5-FA68-0F7C-3AF8DF71C557}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUSv1.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\nexusclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{282DC6D6-D0B5-FA68-0F7C-3AF8DF71C557}|..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NEXUSv1.csproj|c:\\users\\fabiana\\downloads\\nexus_proyecto_v1.0\\nexus_proyecto\\nexus\\cadete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -91,7 +84,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "RegistroEscaneo.cs",
               "DocumentMoniker": "C:\\Users\\FABIANA\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\RegistroEscaneo.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\RegistroEscaneo.cs",
@@ -99,25 +92,11 @@
               "RelativeToolTip": "..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\RegistroEscaneo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T22:06:47.691Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T22:06:47.691Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\FABIANA\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\Program.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\Program.cs",
-              "ToolTip": "C:\\Users\\FABIANA\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\Program.cs",
-              "RelativeToolTip": "..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\Program.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T22:05:09.243Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "NexusServer.cs",
               "DocumentMoniker": "C:\\Users\\FABIANA\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NexusServer.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NexusServer.cs",
@@ -125,12 +104,11 @@
               "RelativeToolTip": "..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NexusServer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T22:05:02.703Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T22:05:02.703Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "NexusClient.cs",
               "DocumentMoniker": "C:\\Users\\FABIANA\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NexusClient.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NexusClient.cs",
@@ -138,12 +116,11 @@
               "RelativeToolTip": "..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\NexusClient.cs",
               "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T22:04:57.991Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T22:04:57.991Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "SistemaMapas.cs",
               "DocumentMoniker": "C:\\Users\\FABIANA\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\SistemaMapas.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\SistemaMapas.cs",
@@ -156,7 +133,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "RealidadMapa.cs",
               "DocumentMoniker": "C:\\Users\\FABIANA\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\RealidadMapa.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\RealidadMapa.cs",
@@ -169,7 +146,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Cadete.cs",
               "DocumentMoniker": "C:\\Users\\FABIANA\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\Cadete.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\Cadete.cs",
@@ -177,12 +154,11 @@
               "RelativeToolTip": "..\\..\\..\\Downloads\\NEXUS_Proyecto_v1.0\\NEXUS_Proyecto\\NEXUS\\Cadete.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T22:02:25.041Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T22:02:25.041Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 2,
               "Title": "NEXUS_GRAFICO.csproj",
               "DocumentMoniker": "C:\\Users\\FABIANA\\source\\repos\\nexusare\\NEXUS_GRAFICO.csproj",
               "RelativeDocumentMoniker": "NEXUS_GRAFICO.csproj",
@@ -190,12 +166,11 @@
               "RelativeToolTip": "NEXUS_GRAFICO.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-15T21:03:00.318Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T21:03:00.318Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 3,
               "Title": ".gitignore",
               "DocumentMoniker": "C:\\Users\\FABIANA\\source\\repos\\nexusare\\.gitignore",
               "RelativeDocumentMoniker": ".gitignore",
@@ -204,18 +179,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-12-15T19:15:45.862Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Conexion.cs",
-              "DocumentMoniker": "C:\\Users\\FABIANA\\source\\repos\\nexusare\\Conexion.cs",
-              "RelativeDocumentMoniker": "Conexion.cs",
-              "ToolTip": "C:\\Users\\FABIANA\\source\\repos\\nexusare\\Conexion.cs",
-              "RelativeToolTip": "Conexion.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T16:30:52.191Z"
             }
           ]
         }
